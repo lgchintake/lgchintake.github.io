@@ -176,12 +176,6 @@ export const portfolio: Portfolio = {
       display: "+91 91753 24567",
     },
     {
-      label: "Phone (UAE, WhatsApp)",
-      url: "https://wa.me/+971581121944",
-      icon: "phone",
-      display: "+971 58112 1944",
-    },
-    {
       label: "LinkedIn",
       url: "https://www.linkedin.com/in/lgchintake",
       icon: "linkedin",
