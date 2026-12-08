@@ -159,7 +159,7 @@ export const portfolio: Portfolio = {
   resume: {
     path: "/resume.pdf",
     fileName: "Laxminarayan_Chintake_Resume.pdf",
-    updated: "2026-11-01",
+    updated: "2026-12-08",
   },
 
   socials: [
